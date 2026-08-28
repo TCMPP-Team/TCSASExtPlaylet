@@ -27,7 +27,9 @@ let package = Package(
                 "TCSASExtPlaylet",
             ],
             resources: [
-                .copy("TUIDramaPlayer.bundle")
+                .copy("TUIDramaPlayer.bundle"),
+                .copy("TUIPlayerCore-Privacy.bundle"),
+                .copy("TUIPlayerShortVideo-Privacy.bundle")
             ]
         )
     ]
