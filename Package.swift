@@ -18,8 +18,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "TCSASExtPlaylet",
-            url: "https://tmf-warehouse-1314481471.cos.ap-beijing.myqcloud.com/tcmpp/ios-sdk/TCSASExtPlaylet/2.3.11/TCSASExtPlaylet_2.3.11.zip",
-            checksum: "c2c7a8613cee7631e139201c5022b2c312ac4a21cee934f3c5969ba638b731a4"
+            url: "https://tmf-warehouse-1314481471.cos.ap-beijing.myqcloud.com/tcmpp/ios-sdk/TCSASExtPlaylet/2.3.12/TCSASExtPlaylet_2.3.12.zip",
+            checksum: "b1422262fa66cb7e5f54ae046392079fe6f60fbe76b05699dd5ff4f98b92a954"
         ),
         .target(
             name: "TCSASExtPlayletWrapper",
